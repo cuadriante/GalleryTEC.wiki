@@ -1,4 +1,4 @@
-##Huffman Code
+## Huffman Code
 
 1. **_Árbol binario de Huffman_**: Se implementó la construcción de un árbol binario de Huffman para almacenar los nodos según su repetibilidad. El árbol inicia con una "raíz", la cual es un vector que contiene los nodos de los píxeles de la imagen. El árbol crece de manera que los píxeles del vector que menos se repiten se vuelven hijos de un nodo padre generado por el algoritmo de compresión. El algoritmo crea una instancia para el nodo padre, le asigna como frecuencia la suma de las frecuencias de los dos primeros nodos del vector y asigna a estos nodos como sus hijos (izquierdo y derecho). El método de "inserción" recibe como parámetro a dicho nodo padre, para luego añadirlo al vector raíz y eliminar a sus hijos de dicho vector, ya que no forman parte de él.  
 
