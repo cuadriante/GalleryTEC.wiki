@@ -8,7 +8,7 @@
 
 ## MongoDB
 
-1. **_Agregar usuarios, imágenes o galerías_**
+1. **_Agregar usuarios, imágenes o galerías_**: La creación de usuarios y sus respectivas galerías se implementó por medio de la colección users, utilizando documentos de bsoncxx e insertandolos a la base de datos de dicha colección. La creación de imágenes se implementó de manera similar, esta vez en la colección imágenes.
 
 2. **_Modificar imágenes o galerías_**
 
