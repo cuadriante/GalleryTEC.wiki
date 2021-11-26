@@ -6,6 +6,8 @@
 
 2. **_Nodo_**: El nodo es una instancia que le da estructura al árbol de Huffman. Se utilizó para almacenar un determinado píxel de la imagen y la frecuencia con la que este píxel se repite en la imagen. El nodo posee dos constructores: uno para los nodos hojas, que sí deben contener información del pixel, y por ende recibe esto como parámetro; y otro sin parámetros, esto para la creación de nodos padres que no necesitan información de píxel. Cada nodo contiene un atributo puntero hacia su posible hijo izquierdo y su posible hijo derecho. Durante la construcción del árbol se asignan según corresponda.   
 
+![](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Captura%20de%20pantalla%20de%202021-11-25%2023-51-33.png)
+
 ## MongoDB
 
 1. **_Vector_**: Se utilizaron vectores para el almacenamiento temporal de información necesaria de cada usuario, como sus galerías, las iágenes de una galería o la metadata de sus imágenes. La figura 2.1. muestra un ejemplo de un método en el cual se utliza un vector para la recopilación de todas las imágenes de una galería de un usuario. 
