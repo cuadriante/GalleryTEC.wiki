@@ -32,4 +32,8 @@
 
 2. **_Json_**: La aplicación cuenta con una serie de archivos Json encargados de guardar segmentos del código de compresión de la imagen. Cada uno de estos archivos almacena datos de las imágenes identificadas por medio de un ID único, teniendo datos singulares como la cadena binaria o el indicador de paridad y datos en común como el diccionario asociado o el largo de la cadena almacenada en cada disco. (Figura 3.2)
 
+![cmdline](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Json.png)
+
+**Figura 3.2.** Imagen con ID=1 almacenada en Json.
+
 ***
