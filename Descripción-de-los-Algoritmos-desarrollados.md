@@ -10,6 +10,8 @@
 
 3. **_Algoritmo de decompresión de Huffman_**: El algoritmo de decompresión de Huffman toma como base el árbol construido durante la compresión, y lee el archivo JSON que contiene el diccionario. La codificación dentro del archivo JSON guía al algoritmo hacia un nodo hoja y retorna el píxel de ese nodo.
 
+![Decompresion](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Captura%20de%20pantalla%20de%202021-11-25%2023-36-40.png)
+
 ## MongoDB
 
 1. **_Agregar, modificar y eliminar usuarios, imágenes o galerías_**: La creación, modificiación y eliminación de usuarios y sus respectivas galerías se implementó por medio de la colección users, utilizando documentos de bsoncxx e insertandolos a la base de datos de dicha colección. La creación, modificación y eliminación de imágenes se implementó de manera similar, esta vez en la colección imágenes. Se utilizaron las funciones de MongoDb insert, update y delete, además de recursividad para recorrer los documentos. La figura 2.1 . muestra la utilización de la función de _insert_one_ para la creación de un documento en la colección de usuarios en la base de datos. La figura 2.2. muestra un ejemplo de un método que verifíca la existencia de un usuario en la base de datos por medio de recursividad. 
