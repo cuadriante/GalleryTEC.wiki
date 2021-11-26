@@ -19,4 +19,6 @@
 **Figura 2.2.** Visualización de datos en documentos de colección users en base de datos GalleryTEC. 
 ## RAID 5
 
+1. **_Ptree_**: La librería Property Tree permite el almacenamiento de datos con estructura json de forma temporal para facilitar la comunicación entre la aplicación y el archivo Json donde se planea escribir la información. Esta clase brinda la posibilidad de realizar uniones de nodos o asignar distintas clases de datos como enteros, cadenas de texto o valores binarios. En la figura 3.1 se muestra como se agregan distintos nodos Ptree a un nodo superior para formar el json completo de una imagen.
+
 ***
