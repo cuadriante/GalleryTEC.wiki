@@ -1,1 +1,1 @@
-Link a LucidChart
+[Link a LucidChart](https://lucid.app/lucidchart/ca7d1d4f-e51f-4547-b42a-9f1999c37d21/edit?viewport_loc=-10%2C323%2C1707%2C768%2C0_0&invitationId=inv_c5112473-981f-4cdd-97a3-73d1a7c1b196)
