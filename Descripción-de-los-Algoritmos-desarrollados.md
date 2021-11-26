@@ -8,8 +8,11 @@
 
 ## MongoDB
 
-1. **_Agregar usuarios, imágenes o galerías_**: La creación de usuarios y sus respectivas galerías se implementó por medio de la colección users, utilizando documentos de bsoncxx e insertandolos a la base de datos de dicha colección. La creación de imágenes se implementó de manera similar, esta vez en la colección imágenes.
+1. **_Agregar, modificar y eliminar usuarios, imágenes o galerías_**: La creación, modificiación y eliminación de usuarios y sus respectivas galerías se implementó por medio de la colección users, utilizando documentos de bsoncxx e insertandolos a la base de datos de dicha colección. La creación, modificación y eliminación de imágenes se implementó de manera similar, esta vez en la colección imágenes. Se utilizaron las funciones de MongoDb insert, update y delete, además de recursividad para recorrer los documentos. La figura 2.1 . muestra la utilización de la función de _insert_one_ para la creación de un documento en la colección de usuarios en la base de datos. La figura 2.2. muestra un ejemplo de un método que verifíca la existencia de un usuario en la base de datos por medio de recursividad. 
 
-2. **_Modificar imágenes o galerías_**
+![adduser](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/addUserToDb.jpeg)
+**Figura 2.1.** Creación de un documento en la colección _users_ de la base de datos GalleryTec por medio de la función de _insert_one_ de mongoDb, que incluye el nombre de usuario, la contraseña y las galerías (inicialmente vacío). 
 
-3. **_Borrar imágenes o galerías_**
+![checkforuser](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/checkForUserInDb.jpeg)
+**Figura 2.2.** Chequeo de la existencia de un usuario en la colección _users_ de la base de datos GalleryTEC, por medio de un cursor y una recorrida recursiva por los documentos de la base de datos. 
+
