@@ -6,6 +6,8 @@
 
 2. **_Algoritmo de compresión de Huffman_**: El algoritmo de compresión de Huffman aprovecha la construcción del árbol mencionada anteriormente. El algoritmo crea un nodo padre y le asigna dos hijos correspondientes a los nodos con la frecuencia más pequeña en ese momento. Luego el algoritmo añade al nodo padre al vector raíz y elimina a sus hijos de este vector. Cuando el vector tenga un tamaño de un elemento, la construcción del árbol se detiene y prosigue a recorrer el árbol para definir la codificación de cada nodo hoja, es decir, de cada píxel. A medida que se asocia un código a un pixel, este se almacena en una clase Dictionary, la cual genera un archivo JSON con dichas asociaciones.
 
+![Compresion](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Captura%20de%20pantalla%20de%202021-11-25%2023-36-31.png)
+
 3. **_Algoritmo de decompresión de Huffman_**: El algoritmo de decompresión de Huffman toma como base el árbol construido durante la compresión, y lee el archivo JSON que contiene el diccionario. La codificación dentro del archivo JSON guía al algoritmo hacia un nodo hoja y retorna el píxel de ese nodo.
 
 ## MongoDB
