@@ -6,9 +6,15 @@
 
 ## MongoDB
 
-1. **_Vector_**: Se utilizaron vectores para el almacenamiento temporal de información necesaria de cada usuario, como sus galerías, las iágenes de una galería o la metadata de sus imágenes. 
+1. **_Vector_**: Se utilizaron vectores para el almacenamiento temporal de información necesaria de cada usuario, como sus galerías, las iágenes de una galería o la metadata de sus imágenes. La figura 2.1. muestra un ejemplo de un método en el cual se utliza un vector para la recopilación de todas las imágenes de una galería de un usuario. 
 
-2. **_Documentos_**: A partir de MongoDB, se implementaron dos colecciones para el almacenamiento de la información de los usuarios y sus imágenes, la cual se manejó en documentos. La primera colección corresponde a _users_ o usuarios. Esta maneja la información del nombre de usuario, su contraseña y sus galerías en un documento. El nombre de todas las galerías se almacena en un documento _array_. La segunda colección corresponde a _images_ o imágenes. Esta maneja en un documento la información de cada imágen, incluída el usuario y galería al que pertenece, su metadata (nombre, autor, año de creación, tamaño, descripción) y el url que le corresponde. 
+![Vector](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/vectorExample.jpeg)
+Figura 2.1. Recopilación de imágenes de una galería de un usuario por medio de un vector. 
 
+2. **_Documentos_**: A partir de MongoDB, se implementaron dos colecciones para el almacenamiento de la información de los usuarios y sus imágenes, la cual se manejó en documentos. La primera colección corresponde a _users_ o usuarios. Esta maneja la información del nombre de usuario, su contraseña y sus galerías en un documento. El nombre de todas las galerías se almacena en un documento _array_. La segunda colección corresponde a _images_ o imágenes. Esta maneja en un documento la información de cada imágen, incluída el usuario y galería al que pertenece, su metadata (nombre, autor, año de creación, tamaño, descripción) y el url que le corresponde. La figura 2.2. muestra un ejemplo de cómo se distribuye la información en los documentos de la base de datos GalleryTEC, en la colección de usuarios. 
+
+![cmdline](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/cmdline.png)
+Figura 2.2. Visualización de datos en documentos de colección users en base de datos GalleryTEC. 
+## RAID 5
 
 ***
