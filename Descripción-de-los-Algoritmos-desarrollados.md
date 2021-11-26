@@ -2,7 +2,7 @@
 
 1. **_Ordenamiento bubble sort_**: El algoritmo de ordenamiento se implementó para ordenar cada iteración de la construcción del árbol de Huffman. Al añadir un nuevo nodo padre, se necesita ordenar de nuevo el vector raíz. El algoritmo se desarrolló de forma que se compara la frecuencia de todos los píxeles, y hace un swap en el caso que corresponda. El ordenamiento es de menor a mayor. 
 
-![](Wiki/Captura de pantalla de 2021-11-25 23-26-46.png)
+![Bubble sort](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Captura%20de%20pantalla%20de%202021-11-25%2023-26-46.png)
 
 2. **_Algoritmo de compresión de Huffman_**: El algoritmo de compresión de Huffman aprovecha la construcción del árbol mencionada anteriormente. El algoritmo crea un nodo padre y le asigna dos hijos correspondientes a los nodos con la frecuencia más pequeña en ese momento. Luego el algoritmo añade al nodo padre al vector raíz y elimina a sus hijos de este vector. Cuando el vector tenga un tamaño de un elemento, la construcción del árbol se detiene y prosigue a recorrer el árbol para definir la codificación de cada nodo hoja, es decir, de cada píxel. A medida que se asocia un código a un pixel, este se almacena en una clase Dictionary, la cual genera un archivo JSON con dichas asociaciones.
 
