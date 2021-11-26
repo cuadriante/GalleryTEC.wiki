@@ -25,14 +25,14 @@
 
 1. **_Ptree_**: La librería Property Tree permite el almacenamiento de datos con estructura json de forma temporal para facilitar la comunicación entre la aplicación y el archivo Json donde se planea escribir la información. Esta clase brinda la posibilidad de realizar uniones de nodos o asignar distintas clases de datos como enteros, cadenas de texto o valores binarios. En la figura 3.1 se muestra como se agregan distintos nodos Ptree a un nodo superior para formar el json completo de una imagen.
 
-![cmdline](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Ptree.png)
+![Ptree](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Ptree.png)
 
 **Figura 3.1.** Almacenamiento de datos por medio de Ptree.
 
 
 2. **_Json_**: La aplicación cuenta con una serie de archivos Json encargados de guardar segmentos del código de compresión de la imagen. Cada uno de estos archivos almacena datos de las imágenes identificadas por medio de un ID único, teniendo datos singulares como la cadena binaria o el indicador de paridad y datos en común como el diccionario asociado o el largo de la cadena almacenada en cada disco. (Figura 3.2)
 
-![cmdline](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Json.png)
+![Json](https://github.com/cuadriante/GalleryTEC/blob/master/Wiki/Json.png)
 
 **Figura 3.2.** Imagen con ID=1 almacenada en Json.
 
